@@ -1,0 +1,141 @@
+=========================================
+
+STYLE GUIDE - CORES E TIPOGRAFIA
+
+=========================================
+
+
+
+-----------------------------------------
+
+CORES (HEX)
+
+-----------------------------------------
+
+
+
+[Brand]
+
+- Brand Light: #F67841
+
+- Brand Mid: #F3541C
+
+- Brand Dark: #E43A12
+
+- Brand Blue: #2135A6
+
+
+
+[Text]
+
+- text-primary: #292524
+
+- text-secondary: #57534E
+
+- text-tertiary: #8F8881
+
+- text-highlight: #E43A12
+
+
+
+[Surface]
+
+- surface-primary: #FFFFFF
+
+- surface-secondary: #FEE7D6
+
+- surface-disabled: #E7E5E4
+
+
+
+[Stroke]
+
+- stroke-default: #D6D3D1
+
+- stroke-highlight: #F3541C
+
+
+
+[Semantic]
+
+- semantic-error: #DC2626
+
+
+
+-----------------------------------------
+
+VARIÁVEIS CSS (:root)
+
+-----------------------------------------
+
+
+
+:root {
+
+  /* Brand */
+
+  --brand-light: #F67841;
+
+  --brand-mid: #F3541C;
+
+  --brand-dark: #E43A12;
+
+  --brand-blue: #2135A6;
+
+
+
+  /* Text */
+
+  --text-primary: #292524;
+
+  --text-secondary: #57534E;
+
+  --text-tertiary: #8F8881;
+
+  --text-highlight: #E43A12;
+
+
+
+  /* Surface */
+
+  --surface-primary: #FFFFFF;
+
+  --surface-secondary: #FEE7D6;
+
+  --surface-disabled: #E7E5E4;
+
+
+
+  /* Stroke */
+
+  --stroke-default: #D6D3D1;
+
+  --stroke-highlight: #F3541C;
+
+
+
+  /* Semantic */
+
+  --semantic-error: #DC2626;
+
+}
+
+
+
+-----------------------------------------
+
+TIPOGRAFIA
+
+-----------------------------------------
+
+Font Family: Poppins (Google Fonts)
+
+
+
+- heading1: 32px | Line Height: 120% | Weight: Bold (700)
+
+- heading2: 24px | Line Height: 120% | Weight: Bold (700)
+
+- heading3: 20px | Line Height: 120% | Weight: Bold (700)
+
+- heading4: 16px | Line Height: 120% | Weight: Bold (700)
