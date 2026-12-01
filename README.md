@@ -23,3 +23,4 @@ O objetivo é criar uma página de formulário de inscrição seguindo o protót
 ## Desenvolvedores
 
 Projeto desenvolvido em dupla como parte do Desafio 2 do Programa Trilhas.
+David e Gaudêncio
