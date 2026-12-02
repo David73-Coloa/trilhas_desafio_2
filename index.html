@@ -45,16 +45,17 @@
             </select>
           </div>
 
-          <div class="input-group">
+          <div class="input-group error">
             <label for="email">E-mail</label>
-            <input type="email" id="email" name="email" placeholder="seuemail@exemplo.com">
-          </div>
+            <input type="email" id="email" name="email" value="daianesilva" placeholder="seuemail@exemplo.com">
+            <span class="error-message">Insira um e-mail válido</span>
+        </div>
 
-          <div class="input-group">
-            <label for="telefone">Telefone</label>
-            <input type="tel" id="telefone" name="telefone" placeholder="(98) 90000-0000">
-          </div>
-        </section>
+        <div class="input-group error">
+           <label for="telefone">Telefone</label>
+          <input type="tel" id="telefone" name="telefone" value="9888" placeholder="(98) 90000-0000">
+         <span class="error-message">Insira um número de telefone válido</span>
+      </div>
 
         <div class="terms-group">
           <input type="checkbox" id="termos" name="termos">
